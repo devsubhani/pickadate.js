@@ -5,3 +5,5 @@
 node_modules/*
 .idea/
 docs/
+config.bat
+node_modules
