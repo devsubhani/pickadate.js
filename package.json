@@ -24,7 +24,7 @@
   },
   "bugs": "https://github.com/amsul/pickadate.js/issues",
   "scripts": {
-    "start": "DEBUG=*,-babel webpack-dev-server --progress --colors --host=0.0.0.0",
+    "start": "node init && DEBUG=*,-babel webpack-dev-server --progress --colors --host=0.0.0.0",
     "pretest": "eslint '**/*.js' --max-warnings 92",
     "test": "NODE_ENV=test NODE_PATH=. nyc mocha $(find . -name '*.spec.js' ! -ipath '*node_modules*') --opts .mocha",
     "test:cover": "nyc --all --reporter=html --reporter=text yarn test",
